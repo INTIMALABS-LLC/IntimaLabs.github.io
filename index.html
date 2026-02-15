@@ -31,10 +31,10 @@
     <meta name="twitter:creator" content="@IntimaLabs">
     
     <!-- Favicon - Browser Support -->
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-browser.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-browser.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Assets/symbol.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Assets/symbol.png">
     <link rel="apple-touch-icon" sizes="180x180" href="Assets/symbol.png">
-    <link rel="shortcut icon" href="favicon-browser.png">
+    <link rel="shortcut icon" href="Assets/symbol.png">
     
     <!-- Theme Color -->
     <meta name="theme-color" content="#f2f2f2" media="(prefers-color-scheme: light)">
@@ -286,6 +286,18 @@
             color: #718096;
             font-size: 0.75rem;
         }
+        .founder-credit {
+            font-size: 0.75rem;
+        }
+        .founder-credit a {
+            color: inherit;
+            text-decoration: none;
+            transition: opacity 0.2s ease;
+        }
+        .founder-credit a:hover {
+            opacity: 0.7;
+            text-decoration: underline;
+        }
         body.dark-mode footer {
             color: #a0a0a0;
         }
@@ -301,40 +313,12 @@
             }
             .theme-toggle {
                 position: fixed;
-                top: auto;
-                bottom: 0.5rem;
-                right: auto;
-                left: 8.5rem;
-                background: transparent;
-                border: none;
-                border-radius: 0;
-                width: auto;
-                height: auto;
-                box-shadow: none;
-                padding: 0;
-            }
-            .theme-toggle:hover {
-                transform: none;
-                box-shadow: none;
-            }
-            .theme-toggle svg {
-                width: 20px;
-                height: 20px;
-                fill: #718096;
-                transition: fill 0.3s ease;
-            }
-            .theme-toggle:hover svg {
-                fill: #2d3748;
-            }
-            body.dark-mode .theme-toggle {
-                background: transparent;
-                border: none;
-            }
-            body.dark-mode .theme-toggle svg {
-                fill: #a0a0a0;
-            }
-            body.dark-mode .theme-toggle:hover svg {
-                fill: #e5e5e5;
+                top: 1rem;
+                right: 1rem;
+                bottom: auto;
+                left: auto;
+                width: 40px;
+                height: 40px;
             }
             .header {
                 margin-bottom: 2rem;
@@ -370,7 +354,7 @@
             }
             .social-links {
                 right: 1rem;
-                bottom: 0.5rem;
+                bottom: 1rem;
                 gap: 1rem;
             }
             .social-links a {
@@ -378,7 +362,17 @@
             }
             footer {
                 left: 1rem;
-                bottom: 0.5rem;
+                bottom: 1rem;
+                max-width: 45%;
+            }
+            .founder-credit {
+                display: flex;
+                flex-direction: column;
+                gap: 0.25rem;
+                font-size: 0.65rem;
+            }
+            .founder-credit .separator {
+                display: none;
             }
         }
     </style>
@@ -419,7 +413,7 @@
         </a>
     </div>
     <footer>
-        <p>&copy; 2025 IntimaLabs</p>
+        <p class="founder-credit"><span>&copy; 2026 IntimaLabs</span><span class="separator"> · </span><span>Founded by <a href="https://www.brayanvillatoro.com/" target="_blank" rel="noopener noreferrer">Brayan Villatoro</a></span></p>
     </footer>
     <script>
         const themeToggle = document.getElementById('themeToggle');
